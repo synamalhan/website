@@ -1,18 +1,19 @@
 export const FONTS = {
-    // Labels and small headers: a bold monospace (was Courier New). Display: Bricolage Grotesque. Body: Plus Jakarta Sans.
-    mono: { fontFamily: "'JetBrains Mono', ui-monospace, monospace", fontWeight: 700 },
-    orb: { fontFamily: "'Bricolage Grotesque', sans-serif" },
-    inter: { fontFamily: "'Plus Jakarta Sans', sans-serif" },
+    // Display: Zilla Slab (engineered but warm). Body: Atkinson Hyperlegible (made for readability, has quirks). Labels and data: Pixelify Sans (a soft pixel font, the retro-OS touch). Notes: Kalam.
+    mono: { fontFamily: "'Pixelify Sans', ui-monospace, monospace", fontWeight: 500 },
+    orb: { fontFamily: "'Zilla Slab', Georgia, serif" },
+    inter: { fontFamily: "'Atkinson Hyperlegible', system-ui, sans-serif" },
+    pixel: { fontFamily: "'Pixelify Sans', ui-monospace, monospace", fontWeight: 700 },
+    hand: { fontFamily: "'Kalam', cursive", fontWeight: 700 }, // margin notes, so the page reads like someone wrote on it
 };
 
 export const btnBase = {
-    ...{ fontFamily: "'Bricolage Grotesque', sans-serif" },
+    ...{ fontFamily: "'Zilla Slab', Georgia, serif" },
     fontWeight: 700,
     fontSize: "1rem",
     letterSpacing: ".05em",
     padding: "12px 28px",
     textDecoration: "none",
-    textTransform: "uppercase",
     transition: "all .25s",
     display: "inline-block",
     borderRadius: "255px 15px 225px 15px/15px 225px 15px 255px",

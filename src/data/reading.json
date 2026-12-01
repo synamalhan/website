@@ -1,26 +1,26 @@
 [
   {
-    "title": "Imogen, Obviously",
-    "link": "https://hardcover.app/books/imogen-obviously",
-    "cover": "https://assets.hardcover.app/edition/31488833/c2cde309b4b092a99ef3c3bb1a80a77c8d47297f.jpeg",
-    "author": "Becky Albertalli"
-  },
-  {
     "title": "The Hunger Games",
     "link": "https://hardcover.app/books/the-hunger-games",
     "cover": "https://assets.hardcover.app/editions/1589497/2979196565308831-lf%202.jpeg",
     "author": "Suzanne Collins"
   },
   {
-    "title": "Circe",
-    "link": "https://hardcover.app/books/circe",
-    "cover": "https://assets.hardcover.app/editions/187333/9694237244087422-circe.jpg",
-    "author": "Madeline Miller"
+    "title": "Rock Paper Scissors",
+    "link": "https://hardcover.app/books/rock-paper-scissors",
+    "cover": "https://assets.hardcover.app/external_data/59614774/7adacbc2f37fc406f27e06543be968c8a8544927.jpeg",
+    "author": "Alice Feeney"
   },
   {
-    "title": "Carmilla",
-    "link": "https://hardcover.app/books/carmilla",
-    "cover": "https://assets.hardcover.app/editions/3910455/9bd4c571-daf3-43c0-9ecb-63d966d25d50.jpg",
-    "author": "J. Sheridan Le Fanu"
+    "title": "The Lamb",
+    "link": "https://hardcover.app/books/the-lamb-2025",
+    "cover": "https://assets.hardcover.app/edition/31794677/cffc4389a89dd30f3a8750f5d7201e3bc8b33eac.jpeg",
+    "author": "Lucy Rose"
+  },
+  {
+    "title": "Chip War: The Fight for the World's Most Critical Technology",
+    "link": "https://hardcover.app/books/chip-war",
+    "cover": "https://assets.hardcover.app/edition/30526208/aa4e64f4-b253-499b-a578-b914c579724d.jpg",
+    "author": "Chris Miller"
   }
 ]

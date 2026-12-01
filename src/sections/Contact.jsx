@@ -16,13 +16,13 @@ export default function Contact() {
     ];
     return (
         <section id="contact" style={{ padding: isMobile ? "60px 24px 80px" : "80px 24px 120px", position: "relative", zIndex: 1, maxWidth: 900, margin: "0 auto", textAlign: "center", color: t.text }}>
-            <H2 style={{ textAlign: "center", fontSize: isMobile ? "2.5rem" : "3.5rem" }}>LET'S CONNECT</H2>
+            <H2 color={t.magenta} style={{ textAlign: "center", fontSize: isMobile ? "2.5rem" : "3.5rem" }}>Let's connect</H2>
             <p style={{ fontSize: "1.1rem", lineHeight: 1.7, color: t.textMute, margin: "8px auto 32px", maxWidth: "50ch" }}>
                 I'm looking for ML, AI and software engineering new-grad roles. The fastest way to reach me is email.
             </p>
             <a href={`mailto:${email}`} style={{
                 display: "inline-flex", alignItems: "center", gap: 12, padding: "16px 28px", borderRadius: 14, textDecoration: "none",
-                background: t.accent, color: t.onAccent, ...FONTS.mono, fontSize: "1.12rem", letterSpacing: ".06em", boxShadow: `0 10px 28px ${t.accent}44`,
+                background: t.accent, color: t.onAccent, ...FONTS.mono, fontSize: "1.12rem", boxShadow: `0 10px 28px ${t.accent}44`,
             }}><FaEnvelope aria-hidden="true" /> {email}</a>
             <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap", marginTop: 22 }}>
                 {links.map(l => (

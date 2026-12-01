@@ -139,7 +139,6 @@ export default function SimpleCarousel({ items = [] }) {
               color: t.textHi,
               fontWeight: 700,
               fontSize: '1rem',
-              textTransform: 'uppercase',
               letterSpacing: '2px',
               margin: 0,
               ...FONTS.orb
@@ -152,7 +151,6 @@ export default function SimpleCarousel({ items = [] }) {
               marginTop: '6px',
               maxWidth: '240px',
               margin: '6px auto 0 auto',
-              textTransform: 'uppercase',
               letterSpacing: '1px',
               ...FONTS.mono
             }}>

@@ -53,7 +53,7 @@ export default function Blog() {
             margin: "0 auto" 
         }}>
             <div style={{ marginBottom: isMobile ? 32 : 52, textAlign: "center" }}>
-                <H2 style={{ textAlign: "center" }}>NOTES</H2>
+                <H2 style={{ textAlign: "center" }}>Notes</H2>
             </div>
 
             <div style={{ 
@@ -90,7 +90,6 @@ export default function Blog() {
                                 border: `1px solid ${t.border}`, 
                                 padding: "22px", 
                                 cursor: "pointer",
-                                backdropFilter: "blur(10px)", 
                                 transition: "all .25s", 
                                 borderRadius: 2,
                                 clipPath: "polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)"
@@ -107,7 +106,7 @@ export default function Blog() {
                                 e.currentTarget.style.transform = `translate(${fl.x}px,${fl.y}px) rotate(${fl.r}deg)`;
                                 e.currentTarget.style.zIndex = 1;
                             }}>
-                            <div style={{ ...FONTS.mono, fontSize: "0.85rem", letterSpacing: ".28em", color: t.cyan, marginBottom: 7 }}>{post.date}</div>
+                            <div style={{ ...FONTS.mono, fontSize: "0.85rem", color: t.cyan, marginBottom: 7 }}>{post.date}</div>
                             <div style={{ ...FONTS.orb, fontWeight: 700, fontSize: ".82rem", color: t.textHi, lineHeight: 1.4, marginBottom: 9 }}>{post.title}</div>
                             <div style={{ fontSize: ".75rem", lineHeight: 1.7, color: t.textMute }}>{post.excerpt}</div>
                         </div>
@@ -123,7 +122,6 @@ export default function Blog() {
                         position: "fixed",
                         inset: 0,
                         background: `${t.bg}cc`,
-                        backdropFilter: "blur(12px)",
                         zIndex: 1000,
                         display: "flex",
                         alignItems: "center",
@@ -170,8 +168,8 @@ export default function Blog() {
                         </button>
 
                         <div style={{ overflowY: "auto", paddingRight: 10 }}>
-                            <div style={{ ...FONTS.mono, fontSize: "0.85rem", color: t.cyan, letterSpacing: 2, marginBottom: 8 }}>{selectedPost.date}</div>
-                            <H2 style={{ fontSize: isMobile ? "1.4rem" : "2rem", marginBottom: 20, color: t.accent, lineHeight: 1.2 }}>{selectedPost.title}</H2>
+                            <div style={{ ...FONTS.mono, fontSize: "0.85rem", color: t.cyan, marginBottom: 8 }}>{selectedPost.date}</div>
+                            <H2 plain style={{ fontSize: isMobile ? "1.4rem" : "2rem", marginBottom: 20, color: t.accent, lineHeight: 1.2 }}>{selectedPost.title}</H2>
                             <div
                                 style={{
                                     ...FONTS.inter,

@@ -28,7 +28,7 @@ export default function Workshop() {
     return (
         <section id="workshop" style={{ padding: isMobile ? "60px 20px" : "100px 24px", position: "relative", zIndex: 10 }}>
             <div style={{ maxWidth: 1000, margin: "0 auto", textAlign: "center" }}>
-                <H2 style={{ textAlign: "center" }}>SIDE PROJECT: AN ORCA</H2>
+                <H2 color={t.teal} style={{ textAlign: "center" }}>Side project: an orca</H2>
                 <p style={{ color: t.textMute, fontSize: "1.05rem", lineHeight: 1.6, maxWidth: "52ch", margin: "0 auto 8px" }}>
                     A Metal Earth-style orca, built in three.js. Thin metal sheets fly in and build it. Then drag to rotate or explode it.
                 </p>
@@ -36,14 +36,14 @@ export default function Workshop() {
                     {near && <Guard><ClientOnly>{() => <Suspense fallback={null}><MetalOrca3D exploded={exploded} reduced={reduced} rotate={!isMobile} play={seen} buildKey={buildKey} /></Suspense>}</ClientOnly></Guard>}
                 </div>
                 <button type="button" onClick={() => setExploded(e => !e)} aria-pressed={exploded} style={{
-                    ...FONTS.mono, fontSize: "0.97rem", letterSpacing: ".14em", padding: "12px 22px", cursor: "pointer", borderRadius: 10,
+                    ...FONTS.mono, fontSize: "0.97rem", padding: "12px 22px", cursor: "pointer", borderRadius: 10,
                     background: "transparent", color: t.textHi, border: `1px solid ${t.borderHi}`,
-                }}>{exploded ? "ASSEMBLE" : "EXPLODE VIEW"}</button>
+                }}>{exploded ? "Assemble" : "Explode view"}</button>
                 {!reduced && <button type="button" onClick={() => { setExploded(false); setBuildKey(k => k + 1); }} style={{
-                    ...FONTS.mono, fontSize: "0.97rem", letterSpacing: ".14em", padding: "12px 22px", cursor: "pointer", borderRadius: 10, marginLeft: 12,
+                    ...FONTS.mono, fontSize: "0.97rem", padding: "12px 22px", cursor: "pointer", borderRadius: 10, marginLeft: 12,
                     background: "transparent", color: t.textHi, border: `1px solid ${t.borderHi}`,
-                }}>REPLAY BUILD</button>}
-                {!isMobile && <div style={{ ...FONTS.mono, fontSize: "0.87rem", letterSpacing: ".14em", color: t.textMute, marginTop: 14 }}>DRAG TO ROTATE</div>}
+                }}>Replay build</button>}
+                {!isMobile && <div style={{ ...FONTS.mono, fontSize: "0.87rem", color: t.textMute, marginTop: 14 }}>Drag to rotate</div>}
             </div>
         </section>
     );

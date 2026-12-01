@@ -36,7 +36,7 @@ export default function Guestbook() {
                 <textarea aria-label="Your note" required minLength={2} maxLength={400} rows={3} placeholder="Your note" value={f.message} onChange={e => setF({ ...f, message: e.target.value })} style={{ ...field, resize: "vertical" }} />
                 <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" value={f.website} onChange={e => setF({ ...f, website: e.target.value })} style={{ position: "absolute", left: "-9999px" }} />
                 <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
-                    <button type="submit" style={{ ...FONTS.mono, letterSpacing: 2, padding: "11px 20px", borderRadius: 10, border: "none", cursor: "pointer", background: t.accent, color: t.onAccent }}>SEND</button>
+                    <button type="submit" style={{ ...FONTS.mono, padding: "11px 20px", borderRadius: 10, border: "none", cursor: "pointer", background: t.accent, color: t.onAccent }}>Send</button>
                     <span role="status" style={{ ...FONTS.mono, fontSize: "0.90rem", color: t.textMute }}>{msg}</span>
                 </div>
             </form>

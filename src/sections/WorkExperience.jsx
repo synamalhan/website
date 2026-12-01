@@ -21,7 +21,7 @@ export default function WorkExperience() {
     return (
         <section id="experience" style={{ padding: isMobile ? "80px 24px" : "120px 24px", position: "relative", zIndex: 1, maxWidth: 1200, margin: "0 auto" }}>
             <div style={{ textAlign: "center", marginBottom: isMobile ? 48 : 72 }}>
-                <H2 style={{ textAlign: "center" }}>EXPERIENCE</H2>
+                <H2 color={t.gold} style={{ textAlign: "center" }}>Experience</H2>
             </div>
 
             <div style={{
@@ -33,7 +33,7 @@ export default function WorkExperience() {
                 {EXPERIENCES.map((exp, i) => (
                     <div
                         key={exp.id}
-                        className={exp.internship ? "float-y" : "tilt-only"}
+                        
                         onClick={() => toggleFlip(i)}
                         style={{
                             height: isMobile ? 400 : 450,
@@ -89,7 +89,6 @@ export default function WorkExperience() {
                                     alignItems: "center",
                                     justifyContent: "center",
                                     padding: 12,
-                                    backdropFilter: "blur(4px)"
                                 }}>
                                     <img src={exp.logo} alt={`${exp.company} logo`} style={{ width: "100%", height: "100%", objectFit: "contain", filter: t.name === "dark" ? "brightness(1.1) contrast(1.1)" : "none" }} />
                                 </div>
@@ -99,7 +98,7 @@ export default function WorkExperience() {
                                     fontSize: isMobile ? "0.7rem" : "0.8rem",
                                     color: t.cyan,
                                     marginBottom: 10,
-                                    letterSpacing: 2,
+                                    
                                     transform: isMobile ? "translateZ(30px)" : "translateZ(40px)"
                                 }}>{exp.years}{exp.internship ? " · INTERNSHIP" : ""}</div>
                                 <div style={{
@@ -134,7 +133,7 @@ export default function WorkExperience() {
                                     {exp.desc}
                                 </div>
 
-                                <div style={{ ...FONTS.mono, fontSize: "0.85rem", letterSpacing: ".14em", color: t.textMute, marginTop: 22, transform: "translateZ(40px)" }}>TAP TO FLIP ↻</div>
+                                <div style={{ ...FONTS.mono, fontSize: "0.85rem", color: t.textMute, marginTop: 22, transform: "translateZ(40px)" }}>Tap to flip ↻</div>
                             </div>
 
                             {/* BACK */}
@@ -172,7 +171,6 @@ export default function WorkExperience() {
                                     alignItems: "center",
                                     justifyContent: "center",
                                     padding: 15,
-                                    backdropFilter: "blur(8px)"
                                 }}>
                                     <img src={exp.logo} alt={`${exp.company} logo`} style={{ width: "100%", height: "100%", objectFit: "contain", filter: t.name === "dark" ? "brightness(1.1) contrast(1.1)" : "none" }} />
                                 </div>
@@ -241,8 +239,7 @@ export default function WorkExperience() {
                                             background: `${t.accent}15`,
                                             border: `1px solid ${t.accent}30`,
                                             borderRadius: 4,
-                                            color: t.accent,
-                                            textTransform: "uppercase"
+                                            color: t.accent
                                         }}>
                                             {tech}
                                         </span>
@@ -250,14 +247,14 @@ export default function WorkExperience() {
                                 </div>
 
                                 <button type="button" onClick={e => { e.stopPropagation(); setOpenId(exp.id); }} style={{
-                                    ...FONTS.mono, fontSize: "0.92rem", letterSpacing: 2, padding: "10px 14px", marginBottom: 12, cursor: "pointer",
+                                    ...FONTS.mono, fontSize: "0.92rem", padding: "10px 14px", marginBottom: 12, cursor: "pointer",
                                     background: t.accent, color: t.onAccent, border: "none", borderRadius: 8, transform: "translateZ(60px)"
-                                }}>VIEW FULL DETAILS</button>
+                                }}>View full details</button>
                                 <div style={{
                                     ...FONTS.mono,
                                     fontSize: "0.85rem",
                                     color: t.textMute,
-                                    letterSpacing: 2,
+                                    
                                     display: "flex",
                                     alignItems: "center",
                                     gap: 8,

@@ -18,8 +18,8 @@ function Cover({ p, big }) {
     const headline = m ? m.value.replace(/\s*\[.*?\]/, "") : null;
     return (
         <div style={{ aspectRatio: big ? "16 / 9" : "16 / 10", borderRadius: 10, padding: "18px 20px", boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "space-between", background: `${c}22`, border: `1px solid ${c}55`, overflow: "hidden" }}>
-            <div style={{ ...FONTS.mono, fontSize: "0.85rem", letterSpacing: ".12em", color: c, display: "flex", justifyContent: "space-between" }}>
-                <span>{(categories.find(x => x.type === p.category)?.title || "").toUpperCase()}</span><span>{p.year}</span>
+            <div style={{ ...FONTS.mono, fontSize: "0.85rem", color: c, display: "flex", justifyContent: "space-between" }}>
+                <span>{categories.find(x => x.type === p.category)?.title}</span><span>{p.year}</span>
             </div>
             {headline ? (
                 <div>
