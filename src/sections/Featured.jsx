@@ -27,7 +27,7 @@ function Card({ p, big }) {
             <div style={{ padding: "0 6px 6px", display: "flex", flexDirection: "column", gap: 10 }}>
                 {status && <div style={{ ...FONTS.mono, fontSize: "0.87rem", color: t.gold }}>{status}</div>}
                 <div style={{ ...FONTS.orb, fontWeight: 800, fontSize: big ? "1.7rem" : "1.35rem", color: t.textHi, lineHeight: 1.2 }}>{p.title}</div>
-                {big && <p style={{ fontSize: ".95rem", lineHeight: 1.5, color: t.textMute, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{p.summary}</p>}
+                {<p style={{ fontSize: ".95rem", lineHeight: 1.5, color: t.textMute, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}>{p.summary}</p>}
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>{p.stack.slice(0, 3).map(s => <Tag key={s}>{s}</Tag>)}</div>
             </div>
         </Link>
