@@ -1,5 +1,6 @@
 import { useTheme } from "../../theme/ThemeContext";
 import { FONTS } from "../styles";
+import { Whale } from "./Retro";
 
 // Hand-drawn bits: a marker underline, a handwritten margin note, and a highlighter.
 // The paths are drawn by hand on purpose (uneven, slightly off-level), so nothing looks machine-perfect.
@@ -63,12 +64,12 @@ export function Squiggle({ color, style }) {
     const { theme: t } = useTheme();
     const c = color || t.textMute;
     return (
-        <svg aria-hidden viewBox="0 0 320 40" style={{ display: "block", width: "min(320px, 70%)", height: 40, margin: "0 auto", opacity: .7, ...style }}>
-            <path d="M4 22 C 24 8, 40 34, 62 20 S 100 8, 122 22 S 160 34, 182 20 S 220 8, 240 21" fill="none" stroke={c} strokeWidth="2.4" strokeLinecap="round" />
-            <path d="M262 24 C 262 14, 280 10, 292 16 C 300 20, 300 28, 290 30 C 280 32, 266 31, 262 24 Z M292 16 L 304 8 M292 16 L 306 20" fill="none" stroke={c} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
-            <circle cx="284" cy="20" r="1.6" fill={c} />
-            <path d="M272 10 C 270 6, 272 3, 270 0 M276 10 C 277 6, 279 4, 280 1" fill="none" stroke={c} strokeWidth="1.6" strokeLinecap="round" />
-        </svg>
+        <div aria-hidden style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 6, ...style }}>
+            <svg viewBox="0 0 250 40" style={{ display: "block", width: "min(250px, 60%)", height: 40, opacity: .7 }}>
+                <path d="M4 22 C 24 8, 40 34, 62 20 S 100 8, 122 22 S 160 34, 182 20 S 220 8, 246 21" fill="none" stroke={c} strokeWidth="2.4" strokeLinecap="round" />
+            </svg>
+            <Whale px={3} />
+        </div>
     );
 }
 

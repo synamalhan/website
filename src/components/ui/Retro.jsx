@@ -44,3 +44,19 @@ export function Marquee({ items }) {
         </div>
     );
 }
+
+// The site's mascot: the same pixel whale as the favicon. Fixed colours, so it matches the tab icon in both themes.
+const WHALE = [
+    "                    ", "     S    S         ", "      S  S          ", "       SS           ",
+    "    oooooo      o  o", "  ooLLLLLLoo    oLoLo", " oLLLLLLLLLLo   oLLLo", " oLLLLLLLLLLLo oLLLo ",
+    "oLLLLLLLLLLLLLooLLo  ", "oLLeeLLLLLLLLLLLLLo  ", "oLLehLLLLLLLLLLLLo   ", "oLPPLLLLLLLLLLLLo    ",
+    "oWWWWLLLLLLLLLLo     ", " oWWWWWWWWWLLLo      ", "  ooWWWWWWWooo       ", "    oooooooo         ",
+];
+const WHALE_COLORS = { o: "#2b2140", L: "#b79bff", W: "#efe6ff", e: "#1b1330", h: "#ffffff", P: "#ff7ac0", S: "#7aa8ff" };
+export function Whale({ px = 2, style }) {
+    return (
+        <svg aria-hidden width={20 * px} height={16 * px} viewBox="0 0 20 16" shapeRendering="crispEdges" style={{ display: "block", flex: "none", ...style }}>
+            {WHALE.flatMap((r, y) => [...r.padEnd(20)].map((ch, x) => WHALE_COLORS[ch] && <rect key={`${x}-${y}`} x={x} y={y} width="1" height="1" fill={WHALE_COLORS[ch]} />))}
+        </svg>
+    );
+}

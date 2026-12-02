@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import { useTheme } from "../theme/ThemeContext";
 import ThemeToggle from "../components/ThemeToggle";
 import { FONTS } from "../components/styles";
+import { Whale } from "../components/ui/Retro";
 import { useIsMobile } from "../hooks/useMediaQuery";
 import { projects, profile } from "../data/portfolio";
 import { EXPERIENCES } from "../data/experience";
@@ -50,8 +51,9 @@ export default function Navbar({ navUp }) {
             borderBottom: (navUp || (isMobile && isOpen)) ? `1px solid ${t.border}` : "1px solid transparent",
             transition: "all .35s",
         }}>
-            <Link to="/" aria-label="Home" style={{ ...FONTS.orb, fontWeight: 900, fontSize: isMobile ? "1rem" : "1.2rem", letterSpacing: ".3em", color: t.textHi, position: "relative", textDecoration: "none" }}>
-                SY<span style={{ color: t.cyan }}>N</span>A
+            <Link to="/" aria-label="Home" style={{ ...FONTS.orb, fontWeight: 900, fontSize: isMobile ? "1rem" : "1.2rem", letterSpacing: ".3em", color: t.textHi, position: "relative", textDecoration: "none", display: "inline-flex", alignItems: "center", gap: 12 }}>
+                <Whale px={isMobile ? 1.5 : 2} />
+                <span>SY<span style={{ color: t.cyan }}>N</span>A</span>
             </Link>
 
             {/* Desktop Navigation */}

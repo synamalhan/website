@@ -1,5 +1,6 @@
 import { useTheme } from "../theme/ThemeContext";
 import { FONTS } from "../components/styles";
+import { Whale } from "../components/ui/Retro";
 import { useIsMobile } from "../hooks/useMediaQuery";
 
 export default function Footer() {
@@ -18,7 +19,7 @@ export default function Footer() {
             position: "relative", 
             zIndex: 1
         }}>
-            <div style={{ ...FONTS.orb, fontWeight: 900, fontSize: isMobile ? ".7rem" : ".8rem", letterSpacing: ".3em", color: t.textMute }}>SYNA</div>
+            <div style={{ ...FONTS.orb, fontWeight: 900, fontSize: isMobile ? ".7rem" : ".8rem", letterSpacing: ".3em", color: t.textMute, display: "flex", alignItems: "center", gap: 10 }}><Whale px={2} />SYNA</div>
             <div style={{ ...FONTS.mono, fontSize: "0.87rem", color: t.textMute, textAlign: "center" }}>© {new Date().getFullYear()} Syna Malhan</div>
         </footer>
     );
